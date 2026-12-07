@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "gay.ehuh",
+    "module": "eh-api",
+    "version": "1.1+1.21.11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eh-api-1.1+1.21.11.jar",
+          "url": "eh-api-1.1+1.21.11.jar",
+          "size": 258283,
+          "sha512": "15e8e5f3286f284e10550d65f611727c1b7bf2ec62b10462c347e0ace0f2c03071aa7923afa5f74fc28edddedfb2dcd2225cf3a26e6c7ed19945338fea6a8ac2",
+          "sha256": "1ea4ef3aa35e2da409e9c565d52ac62fe0b55f17d7183844e98a8cd73e8d5deb",
+          "sha1": "c137c1d78f1064350a98c68b15aa73753202e21d",
+          "md5": "21883b8620824e15d2328a3b4aa7c9da"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.20"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.19.5"
+          }
+        },
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-language-kotlin",
+          "version": {
+            "requires": "1.13.10+kotlin.2.3.20"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.141.3+1.21.11"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eh-api-1.1+1.21.11.jar",
+          "url": "eh-api-1.1+1.21.11.jar",
+          "size": 258283,
+          "sha512": "15e8e5f3286f284e10550d65f611727c1b7bf2ec62b10462c347e0ace0f2c03071aa7923afa5f74fc28edddedfb2dcd2225cf3a26e6c7ed19945338fea6a8ac2",
+          "sha256": "1ea4ef3aa35e2da409e9c565d52ac62fe0b55f17d7183844e98a8cd73e8d5deb",
+          "sha1": "c137c1d78f1064350a98c68b15aa73753202e21d",
+          "md5": "21883b8620824e15d2328a3b4aa7c9da"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eh-api-1.1+1.21.11-sources.jar",
+          "url": "eh-api-1.1+1.21.11-sources.jar",
+          "size": 171620,
+          "sha512": "f31403352ad6ad0b209946e88cb4b944b3dc40a21d0731af4ccbf6be74dae5069322328de1d52150bce6c2212ab272769a7b55bbd5940312c279f6fc5aa19671",
+          "sha256": "ba3ed8ec3de253958368c220b35b00afff152e840350940a3c09cb9fed4f1ffc",
+          "sha1": "94d7c411b04d4bac1610ed49f0cf902a8b4ec45c",
+          "md5": "dc74856ced0e2cf85fa124bd6c422945"
+        }
+      ]
+    }
+  ]
+}
